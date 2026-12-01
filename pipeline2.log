@@ -1,0 +1,86 @@
+=== round2 start 2026-11-11T11:03:23+01:00
+PIPELINE2 START 2026-11-11 11:03:23
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_sweep_grid.jsonl 2026-11-11 11:03:23
+QUEUE START jobs_sweep_grid.jsonl n=3 2026-11-11 11:03:23
+[1/3] ok sweep_web_mlp_m_lr0.002_s100 896s 2026-11-11 11:18:19
+[2/3] ok sweep_web_mlp_m_lr0.004_s100 896s 2026-11-11 11:33:15
+[3/3] ok sweep_web_mlp_m_lr0.008_s100 896s 2026-11-11 11:48:12
+QUEUE DONE jobs_sweep_grid.jsonl 2026-11-11 11:48:12
+<< rc=0
+sweep_ extend round 0: []
+P1 best {'mlp_m': 0.004}
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_1x_mlp_m.jsonl 2026-11-11 11:48:12
+QUEUE START jobs_1x_mlp_m.jsonl n=5 2026-11-11 11:48:12
+[1/5] ok web_mlp_m_lr0.004_s0 914s 2026-11-11 12:03:25
+[2/5] ok web_mlp_m_lr0.004_s1 914s 2026-11-11 12:18:39
+[3/5] ok web_mlp_m_lr0.004_s2 914s 2026-11-11 12:33:53
+[4/5] ok web_mlp_m_lr0.004_s3 913s 2026-11-11 12:49:06
+[5/5] ok web_mlp_m_lr0.004_s4 914s 2026-11-11 13:04:20
+QUEUE DONE jobs_1x_mlp_m.jsonl 2026-11-11 13:04:20
+<< rc=0
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_sweep4x_grid.jsonl 2026-11-11 13:04:20
+QUEUE START jobs_sweep4x_grid.jsonl n=6 2026-11-11 13:04:20
+=== round2 start 2026-11-11T13:13:01+01:00
+PIPELINE2 START 2026-11-11 13:13:01
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_sweep_grid.jsonl 2026-11-11 13:13:01
+QUEUE START jobs_sweep_grid.jsonl n=3 2026-11-11 13:13:01
+[1/3] ok sweep_web_mlp_b_lr0.002_s100 896s 2026-11-11 13:27:57
+[2/3] ok sweep_web_mlp_b_lr0.004_s100 896s 2026-11-11 13:42:54
+[3/3] ok sweep_web_mlp_b_lr0.008_s100 896s 2026-11-11 13:57:50
+QUEUE DONE jobs_sweep_grid.jsonl 2026-11-11 13:57:50
+<< rc=0
+sweep_ extend round 0: []
+P1 best {'mlp_b': 0.004}
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_1x_mlp_b.jsonl 2026-11-11 13:57:50
+QUEUE START jobs_1x_mlp_b.jsonl n=5 2026-11-11 13:57:50
+[1/5] ok web_mlp_b_lr0.004_s0 914s 2026-11-11 14:13:04
+[2/5] ok web_mlp_b_lr0.004_s1 914s 2026-11-11 14:28:18
+[3/5] ok web_mlp_b_lr0.004_s2 914s 2026-11-11 14:43:31
+[4/5] ok web_mlp_b_lr0.004_s3 914s 2026-11-11 14:58:45
+[5/5] ok web_mlp_b_lr0.004_s4 914s 2026-11-11 15:13:59
+QUEUE DONE jobs_1x_mlp_b.jsonl 2026-11-11 15:13:59
+<< rc=0
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_sweep4x_grid.jsonl 2026-11-11 15:13:59
+QUEUE START jobs_sweep4x_grid.jsonl n=6 2026-11-11 15:13:59
+[1/6] ok sweep4x_webxl_base_lr0.002_s100 3331s 2026-11-11 16:09:30
+[2/6] ok sweep4x_webxl_mlp_lr0.002_s100 3435s 2026-11-11 17:06:45
+[3/6] ok sweep4x_webxl_mlp_b_lr0.002_s100 3433s 2026-11-11 18:03:59
+[4/6] ok sweep4x_webxl_base_lr0.004_s100 3330s 2026-11-11 18:59:29
+[5/6] ok sweep4x_webxl_mlp_lr0.004_s100 3431s 2026-11-11 19:56:40
+[6/6] ok sweep4x_webxl_mlp_b_lr0.004_s100 3433s 2026-11-11 20:53:53
+QUEUE DONE jobs_sweep4x_grid.jsonl 2026-11-11 20:53:53
+<< rc=0
+sweep4x_ extend round 0: [('base', 0.001), ('mlp', 0.001), ('mlp_b', 0.001)]
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_sweep4x_ext0.jsonl 2026-11-11 20:53:53
+QUEUE START jobs_sweep4x_ext0.jsonl n=3 2026-11-11 20:53:53
+[1/3] ok sweep4x_webxl_base_lr0.001_s100 3329s 2026-11-11 21:49:22
+[2/3] ok sweep4x_webxl_mlp_lr0.001_s100 3433s 2026-11-11 22:46:35
+[3/3] ok sweep4x_webxl_mlp_b_lr0.001_s100 3435s 2026-11-11 23:43:50
+QUEUE DONE jobs_sweep4x_ext0.jsonl 2026-11-11 23:43:50
+<< rc=0
+sweep4x_ extend round 1: []
+P2 LRs {"base": 0.002, "ffn_big": 0.002, "gate": 0.002, "mlp_res": 0.002, "mlp": 0.002, "mlp_b": 0.002} check variants agree on 0.002; used for all
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_4x.jsonl 2026-11-11 23:43:50
+QUEUE START jobs_4x.jsonl n=18 2026-11-11 23:43:50
+[1/18] ok x4_webxl_base_lr0.002_s0 3344s 2026-11-12 00:39:34
+[2/18] ok x4_webxl_ffn_big_lr0.002_s0 3417s 2026-11-12 01:36:31
+[3/18] ok x4_webxl_gate_lr0.002_s0 3475s 2026-11-12 02:34:26
+[4/18] ok x4_webxl_mlp_res_lr0.002_s0 3484s 2026-11-12 03:32:31
+[5/18] ok x4_webxl_mlp_lr0.002_s0 3449s 2026-11-12 04:30:00
+[6/18] ok x4_webxl_mlp_b_lr0.002_s0 3450s 2026-11-12 05:27:29
+[7/18] ok x4_webxl_base_lr0.002_s1 3345s 2026-11-12 06:23:14
+[8/18] ok x4_webxl_ffn_big_lr0.002_s1 3416s 2026-11-12 07:20:10
+[9/18] ok x4_webxl_gate_lr0.002_s1 3474s 2026-11-12 08:18:04
+[10/18] ok x4_webxl_mlp_res_lr0.002_s1 3482s 2026-11-12 09:16:06
+[11/18] ok x4_webxl_mlp_lr0.002_s1 3449s 2026-11-12 10:13:35
+[12/18] ok x4_webxl_mlp_b_lr0.002_s1 3449s 2026-11-12 11:11:04
+[13/18] ok x4_webxl_base_lr0.002_s2 3340s 2026-11-12 12:06:44
+[14/18] ok x4_webxl_ffn_big_lr0.002_s2 3412s 2026-11-12 13:03:35
+[15/18] ok x4_webxl_gate_lr0.002_s2 3473s 2026-11-12 14:01:28
+[16/18] ok x4_webxl_mlp_res_lr0.002_s2 3481s 2026-11-12 14:59:29
+[17/18] ok x4_webxl_mlp_lr0.002_s2 3449s 2026-11-12 15:56:59
+[18/18] ok x4_webxl_mlp_b_lr0.002_s2 3449s 2026-11-12 16:54:27
+QUEUE DONE jobs_4x.jsonl 2026-11-12 16:54:27
+<< rc=0
+>> /home/agent/nonlinear_wo/.venv/bin/python runner.py jobs_16x.jsonl 2026-11-12 16:54:27
+QUEUE START jobs_16x.jsonl n=18 2026-11-12 16:54:27

@@ -1,0 +1,2 @@
+step,tokens,lr,train_loss,val_loss,ms_per_step,elapsed_s
+50,1638400,0.000101387,8.01344,7.21629,1514.90,76.8

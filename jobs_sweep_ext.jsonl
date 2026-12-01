@@ -1,0 +1,9 @@
+{"variant": "base", "data": "enwik8", "seed": 100, "lr": 0.008, "steps": 2700, "warmup": 270, "micro": 128, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "mlp_res", "data": "enwik8", "seed": 100, "lr": 0.008, "steps": 2700, "warmup": 270, "micro": 128, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "ffn_big", "data": "enwik8", "seed": 100, "lr": 0.008, "steps": 2700, "warmup": 270, "micro": 128, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "base", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "gate", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "mlp", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "mlp_res", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "lin2", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}
+{"variant": "ffn_big", "data": "web", "seed": 100, "lr": 0.008, "steps": 5000, "warmup": 500, "micro": 32, "eval_splits": "val", "out": "sweep", "tag": "sweep_"}

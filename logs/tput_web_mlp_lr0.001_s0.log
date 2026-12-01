@@ -1,0 +1,8 @@
+RUN tput_web_mlp_lr0.001_s0 params=30908544 nonemb=11511552
+/home/agent/nonlinear_wo/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step 50 train 8.3886 val 6.9746 729.0ms/step
+step 200 train 6.4836 val 6.1142 185.7ms/step
+step 400 train 5.9655 val 5.7732 187.9ms/step
+FINAL {}
+DONE

@@ -1,0 +1,20 @@
+[gpu-run 23:50:42] reserved 4500 MiB for nonlinear-wo [--mib]
+[gpu-run 23:50:42] llmd: room made (ollama 0 MiB, budget 5335 MiB)
+RUN enwik8_ffn_big_lr0.004_s5 params=11708160 nonemb=11511552
+/home/agent/nonlinear_wo/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step 50 train 3.3246 val 2.6434 109.8ms/step
+step 250 train 2.3233 val 1.9508 64.8ms/step
+step 500 train 1.6421 val 1.4539 65.0ms/step
+step 750 train 1.3503 val 1.3245 65.1ms/step
+step 1000 train 1.2561 val 1.2622 65.1ms/step
+step 1250 train 1.2025 val 1.2213 65.1ms/step
+step 1500 train 1.1640 val 1.1829 65.1ms/step
+step 1750 train 1.1276 val 1.1537 65.1ms/step
+step 2000 train 1.1021 val 1.1266 65.1ms/step
+step 2250 train 1.0756 val 1.1077 65.1ms/step
+step 2500 train 1.0585 val 1.0943 65.1ms/step
+step 2700 train 1.0497 val 1.0860 65.1ms/step
+FINAL {"final_val_loss": 1.0626866826385613, "final_test_loss": 1.0463034553307127, "final_val_bpc": 1.533132807061396, "final_test_bpc": 1.5094968062706062}
+DONE
+[gpu-run 23:53:58] nonlinear-wo peak 3424 MiB over 196s; recorded need now 6834 MiB
